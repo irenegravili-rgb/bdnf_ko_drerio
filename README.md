@@ -111,4 +111,4 @@ Identical pipeline to 001 with `comparison_group = "Mut / WT"` and `COMP = "comp
 
 The annotation table in the `resources/` folder
 (`NothoIDs_local_to_ensembl_to_human_mouse_zebrafish_032025_Ensembl113.tsv`) was
-produced by @Danvor as a shared resource for the Biology of Aging Lab.
+produced by @[Danvor](https://github.com/Danvor) as a shared resource for the Biology of Aging Lab.
