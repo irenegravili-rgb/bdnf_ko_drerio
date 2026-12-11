@@ -1,8 +1,8 @@
 # Proteomic data analysis of BDNF-KO in zebrafish acorss 5 different tissues
 
+R scripts for the zebrafish (*Danio rerio*) BDNF project in the context of the manuscript: "Mitochondrial dysfunction is a systemic and gene dosage-sensitive signature of Bdnf deficiency in zebrafish" by Roberta Camera, __Irene Gravili__, Maria Marchese, Filippo Maria Santorelli, Baldassare Fronte, Eva Terzibasi Tozzini, Cristiano Bertolucci, Salvatore D’Aniello, Alessandro Cellerino.
 
-R scripts for the zebrafish (*Danio rerio*) BDNF project. The analysis covers two
-parts:
+The analysis covers two parts:
 
 1. **Proteomics meta-analysis** across five tissues (heart, cerebellum, optic
    tectum, retina, telencephalon) for two genotype comparisons:
@@ -11,7 +11,7 @@ parts:
 2. **Mitochondrial respiration (Seahorse OCR)** in WT, Het and KO larvae,
    explored by PCA and biplots.
 
-A helper script maps the lab's shared gene annotation table to UniProt protein
+A helper script maps gene annotation table to UniProt protein
 IDs for zebrafish, mouse and human.
 
 ## Project layout
@@ -62,9 +62,7 @@ Helper functions sourced by the meta-analysis scripts.
 | `annotate_data()` | 001, 002 | Subsets a tissue table to one comparison group, keeps columns 2, 4, 6, 9, 10 and writes `../data/<comp>/<tissue>.txt`. Returns the *unfiltered* input table. |
 | `rownames2col()` | 001, 002 | Moves row names into a `.rownames` column so tables can be merged. |
 | `FisherMA()` | 001, 002 | Fisher's method across tissues on a protein × tissue p-value matrix. Adds `test.pvalue` (Fisher statistic), `global.pvalue` and `rank`. |
-| `statmeanAnnotation()` | none | Builds a combined stats matrix from a list of result objects (legacy, different input format). |
-| `pmatrixAnnotation()` | none | Builds a p-value matrix from `greater`/`less` test results (legacy, different input format). |
-| `chooseAnnotation()` | none | Adds Entrez and Ensembl IDs to a result table using a biomaRt UniProt table (pairs conceptually with 005). |
+| `chooseAnnotation()` | none | Adds Entrez and Ensembl IDs to a result table using a biomaRt UniProt table (005). |
 
 ### `001_proteinMeta-analysis_comp1.R` – Het / WT meta-analysis
 - **Input:** the five `data/<Tissue>/*_removed_candidates.xlsx` tables.
