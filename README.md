@@ -1,4 +1,4 @@
-# Proteomic data analysis of BDNF-KO zebrafish in 5 different tissues
+# Proteomic data analysis of BDNF-KO in zebrafish acorss 5 different tissues
 
 
 R scripts for the zebrafish (*Danio rerio*) BDNF project. The analysis covers two
